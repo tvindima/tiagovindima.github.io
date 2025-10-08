@@ -10,10 +10,11 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://tiagovindima.com" />
   <meta property="og:image" content="/og.jpg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
   <style>
-    :root{--bg:#000;--text:#fff;--muted:#c8c8c8;--accent:#bfa14a}
+    :root{--bg:#000;--text:#fff;--muted:#c8c8c8;--accent:#ffffff}
     *{box-sizing:border-box}
     html,body{height:100%;margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;scroll-behavior:smooth}
     a{color:var(--accent);text-decoration:none;font-weight:600;transition:color .3s}
@@ -27,12 +28,13 @@
     .links a{position:relative;padding-bottom:2px}
     .links a::after{content:'';position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--accent);transition:opacity .3s;opacity:.5}
     .links a:hover::after{opacity:1}
-    section#about{position:relative;min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
-    section#about::before{content:'';position:absolute;inset:0;background:url('about.jpg') center/cover no-repeat;filter:grayscale(100%);z-index:0}
-    section#about::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,.4);z-index:1}
-    #about .inner{position:relative;z-index:2;max-width:860px;padding:56px 24px;color:#fff}
-    #about h2{font-size:clamp(22px,3vw,36px);margin:0 0 16px}
-    #about p{line-height:1.7;font-size:clamp(15px,1.6vw,19px);margin:0 auto}
+
+    section#about{padding:120px 20px;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:left;gap:60px}
+    @media(min-width:880px){section#about{flex-direction:row;align-items:center;gap:80px;text-align:left;justify-content:center}}
+    .about-img{max-width:420px;width:100%;filter:grayscale(100%);}
+    .about-text{max-width:640px;color:#fff}
+    .about-text h2{font-size:clamp(22px,3vw,36px);margin-bottom:20px;color:#fff}
+    .about-text p{font-size:clamp(15px,1.6vw,19px);line-height:1.7;color:#e6e6e6}
   </style>
 </head>
 <body>
@@ -47,9 +49,14 @@
   </main>
 
   <section id="about">
-    <div class="inner">
+    <img src="about.png" alt="Tiago Vindima portrait" class="about-img" />
+    <div class="about-text">
       <h2>About Tiago Vindima</h2>
-      <p>Tiago Vindima lidera projetos de mediação e investimento imobiliário no segmento de luxo em Portugal. Foco em rigor, confidencialidade e criação de valor. Rede internacional, negociação estratégica e curadoria de propriedades de exceção ao nível que o mercado mais exigente espera.</p>
+      <p>Reconhecido especialista em mediação e investimento imobiliário de luxo em Portugal, com atuação nacional e internacional.<br><br>
+      Mais do que vender propriedades, Tiago representa pessoas, projetos e estilos de vida — conectando arquitetura, design e investimento num só propósito: criar valor real e duradouro.<br><br>
+      Combina visão estratégica, análise de mercado e um networking altamente selecionado para representar propriedades exclusivas e investidores exigentes.<br><br>
+      Opera com total confidencialidade, <em>due diligence</em> rigorosa e compromisso absoluto com a excelência.<br><br>
+      A sua experiência estende-se a operações de <em>mergers & acquisitions</em>, gestão de portfólios e projetos <em>hospitality</em> de alto padrão.</p>
     </div>
   </section>
 </body>
