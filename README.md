@@ -1,2 +1,2 @@
-# TIAGO VINDIMA — Landing (v4)
-Inclui imagem de fundo principal e layout About original.
+# TIAGO VINDIMA — Landing (v6)
+Updated Imóveis+ link to https://imoveismais.pt/leiria.
