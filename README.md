@@ -1,2 +1,2 @@
-# TIAGO VINDIMA — Landing (v3)
-About: foto sem fundo à esquerda, texto centrado horizontalmente, tudo a branco.
+# TIAGO VINDIMA — Landing (v4)
+Inclui imagem de fundo principal e layout About original.
